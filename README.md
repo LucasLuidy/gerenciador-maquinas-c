@@ -78,6 +78,4 @@ O vetor tem capacidade para **100 máquinas**. O limite é verificado no preench
 
 A listagem precisa retornar a quantidade de máquinas exibidas para atender ao enunciado. O menu também oferece um filtro vazio para listar todas, mas `scanf("%s", ...)` ignora espaços e Enter, impedindo essa entrada pela interface atual.
 
-As entradas numéricas, os registros duplicados e o tamanho dos textos ainda precisam de validação. O fluxo dos menus também foi organizado de forma diferente da sequência solicitada na atividade.
-
 [![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)](https://github.com/LucasLuidy?tab=repositories&language=c)
